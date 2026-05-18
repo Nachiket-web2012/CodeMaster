@@ -1,0 +1,6 @@
+{
+  "name": "CodeMaster AI Tutor",
+  "description": "An AI-powered tutor that teaches Python, Java, and HTML with interactive lessons and chat support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
